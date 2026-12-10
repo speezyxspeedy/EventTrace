@@ -1,0 +1,6 @@
+{
+  "name": "EventTrace",
+  "description": "Interactive event-driven architecture debugger for designing, simulating, inspecting, replaying, and troubleshooting workflows locally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
